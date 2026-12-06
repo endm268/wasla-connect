@@ -39,13 +39,10 @@ class Panel extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final c = Theme.of(context).colorScheme;
-    return Container(
-      padding: EdgeInsets.all(padding),
-      decoration: BoxDecoration(
-        color: color ?? c.surfaceContainerLow,
-        borderRadius: BorderRadius.circular(24),
-      ),
-      child: child,
+    return Material(
+      color: color ?? c.surfaceContainerLow,
+      borderRadius: BorderRadius.circular(24),
+      child: Padding(padding: EdgeInsets.all(padding), child: child),
     );
   }
 }
