@@ -1,0 +1,273 @@
+{
+  "@@locale": "en",
+  "brand": "Wasla",
+  "devices": "Devices",
+  "files": "Files",
+  "connected": "Connected",
+  "offline": "Offline",
+  "unpaired": "Not paired",
+  "needPhone": "Connect your phone to browse files.",
+  "openDevices": "Open devices",
+  "sharedFolders": "Shared folders",
+  "shareHint": "Choose which folders your computer can browse and copy to.",
+  "unshare": "Stop sharing",
+  "chooseFolder": "Choose a folder",
+  "fileTransfers": "File transfers",
+  "background": "Keep transfers running in the background",
+  "backgroundHint": "Wasla keeps transferring when you switch apps and reconnects when your computer returns to the network.",
+  "notices": "Transfer notifications",
+  "noticesOn": "On for this phone",
+  "noticesOff": "Off for this phone",
+  "pairQr": "Wasla pairing QR code",
+  "onlineNow": "Connected now",
+  "waiting": "Waiting for paired device",
+  "newDevice": "Pair a new device",
+  "pairPhone": "Pair your phone and computer",
+  "encryptedLocal": "Your connection is encrypted on your local network.",
+  "openPeer": "Open Wasla on the other device and join the same network.",
+  "scanFromPhone": "Open Wasla on your phone and scan this code on the same network.",
+  "scanFromPc": "Open Wasla on Windows, then scan its pairing code.",
+  "unpair": "Unpair",
+  "unpairAsk": "Unpair this device?",
+  "unpairHint": "You’ll need a new pairing code to reconnect.",
+  "pairing": "Pairing…",
+  "scanQr": "Scan pairing code",
+  "renewQr": "Refresh code",
+  "scanPc": "Scan the computer’s code",
+  "phone": "Phone",
+  "computer": "Computer",
+  "fromPhone": "Phone to computer",
+  "fromComputer": "Computer to phone",
+  "receivedPhone": "Received from phone",
+  "sentPhone": "Sent to phone",
+  "pickWithinDrive": "Choose a folder inside the drive to send.",
+  "nameUsed": "Name already in use",
+  "keepBothHint": "Keep both copies by adding a number to the new name.",
+  "keepBoth": "Keep both",
+  "chooseComputerFolder": "Choose computer folder",
+  "refresh": "Refresh",
+  "parentFolder": "Parent folder",
+  "choosePcDestination": "Choose a computer destination",
+  "shareRefresh": "Share a folder from your phone, then refresh.",
+  "emptyFolder": "This folder is empty",
+  "toComputer": "To computer",
+  "toPhone": "To phone",
+  "copyToComputer": "Copy to computer",
+  "copyToPhone": "Copy to phone",
+  "sendFolder": "Send a computer folder",
+  "sendOpenFolder": "Send open folder to phone",
+  "cancelTransfer": "Cancel transfer",
+  "hideResult": "Dismiss result",
+  "nameValid": "Enter a valid folder name.",
+  "createOnPhone": "Create folder on phone",
+  "folderName": "Folder name",
+  "back": "Back",
+  "creating": "Creating…",
+  "create": "Create",
+  "copyWhere": "Where on your phone?",
+  "createHere": "Create folder here",
+  "refreshFolders": "Refresh folders",
+  "shareFirst": "Choose a folder to share in Wasla on your phone, then refresh.",
+  "noSubfolders": "No subfolders here.",
+  "shareAnother": "To add a location, share it in Wasla on your phone and refresh this list.",
+  "readOnly": "This location is read-only. Choose a writable folder.",
+  "cancel": "Cancel",
+  "copyHere": "Copy here",
+  "connectionLost": "Connection lost",
+  "largeMessage": "Message too large",
+  "listFailed": "Could not refresh folder",
+  "cancelled": "Transfer cancelled",
+  "folderDepth": "Too many nested folders",
+  "sizeChanged": "File size changed during transfer",
+  "saveFailed": "Could not save the copy in this folder",
+  "file": "File",
+  "discoveryUnavailable": "Network discovery is temporarily unavailable.",
+  "unavailableRequest": "Request unavailable",
+  "pairFailed": "Pairing failed",
+  "expired": "Pairing code expired",
+  "notPaired": "Device is not paired",
+  "scanWasla": "Scan the code from Wasla on your computer",
+  "incompletePair": "Pairing is incomplete",
+  "unreachable": "Could not reach the computer on the local network",
+  "cameraError": "Could not open the camera. {detail}",
+  "@cameraError": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "setupError": "Could not set up the connection. {detail}",
+  "@setupError": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "createError": "Could not create folder. {detail}",
+  "@createError": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "openError": "Could not open folder. {detail}",
+  "@openError": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "copyItem": "Copy {name}",
+  "@copyItem": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "completedTo": "Copied to {path} · {name}",
+  "@completedTo": {
+    "placeholders": {
+      "path": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "completedPhone": "Copied to phone · {path} / {name}",
+  "@completedPhone": {
+    "placeholders": {
+      "path": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "cancelledItem": "Transfer cancelled · {name}",
+  "@cancelledItem": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "failedItem": "Could not transfer {name} · {detail}",
+  "@failedItem": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "language": "Language",
+  "guide": "User guide",
+  "next": "Next",
+  "done": "Done",
+  "restart": "Start again",
+  "stepCount": "Step {step} of {total}",
+  "@stepCount": {
+    "placeholders": {
+      "step": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "demo": "Practice with sample files",
+  "guidePair": "Pair your devices",
+  "guidePairHint": "Join the same Wi-Fi network on both devices. Open Wasla on Windows and scan its code with Wasla on your phone. Files travel over an encrypted local connection.",
+  "guideGrant": "Share a phone folder",
+  "guideGrantHint": "On your phone, choose a folder and allow Wasla to use it. Pick a sample folder below to practise.",
+  "guideCopy": "Copy a computer folder",
+  "guideCopyHint": "On Windows, choose “Send a computer folder” and select the source. Open the shared phone destination and choose “Copy here”. Try the button below.",
+  "guideBack": "Receive files and keep transferring",
+  "guideBackHint": "To copy the other way, open the shared folder in the Windows phone pane and choose “To computer”. Enable completion notifications on your phone. Background mode keeps transfers running when you switch apps.",
+  "sampleSaved": "Sample copied to {path}",
+  "@sampleSaved": {
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "trayOpen": "Open Wasla",
+  "trayExit": "Quit Wasla",
+  "bgTitle": "Wasla is running in the background",
+  "trayHint": "Open Wasla from the taskbar tray, or choose Quit to exit.",
+  "transferChannel": "Completed transfers",
+  "connChannel": "Background connection",
+  "fromPcNotice": "Received from computer",
+  "toPcNotice": "Sent to computer",
+  "bgHint": "Ready to connect to your paired computer and transfer files",
+  "bgStop": "Stop background mode",
+  "grantGone": "This folder is no longer shared",
+  "missingFolder": "Folder unavailable",
+  "invalidName": "Invalid name",
+  "partial": "File incomplete",
+  "commitError": "Could not save file",
+  "folder": "Folder",
+  "openPhone": "Open Wasla on your phone",
+  "fileAccess": "Could not access file",
+  "favorites": "Favorite destinations",
+  "pinFolder": "Save as favorite",
+  "unpinFolder": "Remove favorite",
+  "openFolder": "Open folder",
+  "resumeCopy": "Resume transfer",
+  "pendingCopy": "Unfinished transfer",
+  "discardJob": "Discard this transfer",
+  "discardHint": "Files already copied will stay in the destination.",
+  "photoImport": "Import new photos only",
+  "photoSource": "Choose the phone photo folder",
+  "useFolder": "Use this folder",
+  "checkPhotos": "Check for new photos",
+  "checkingPhotos": "Comparing photos…",
+  "photosReady": "New photos: {count}",
+  "@photosReady": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "copyNow": "Copy now",
+  "changeFolders": "Change folders",
+  "stopPhotoPair": "Unlink photo folders",
+  "shareFromApps": "Share from another app",
+  "sendToPc": "Send to paired computer",
+  "shareCount": "Selected items: {count}",
+  "@shareCount": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "shareQueued": "Waiting for the computer to receive",
+  "receiveShare": "Receive shared files",
+  "explorerShare": "Send selected item to phone",
+  "fileTools": "Transfer tools",
+  "selectLocation": "Choose a save folder on your computer",
+  "photosDone": "New photos copied: {count}",
+  "@photosDone": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "confirmFavorites": "Choose a favorite or browse phone folders.",
+  "sendWithWasla": "Send with Wasla"
+}

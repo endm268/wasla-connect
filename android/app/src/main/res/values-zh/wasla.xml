@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Wasla</string>
+    <string name="transfer_channel">已完成的传输</string>
+    <string name="conn_channel">后台连接</string>
+    <string name="from_pc_notice">已从电脑接收</string>
+    <string name="to_pc_notice">已发送到电脑</string>
+    <string name="bg_title">Wasla 正在后台运行</string>
+    <string name="bg_hint">已准备好连接配对的电脑并传输文件</string>
+    <string name="bg_stop">停止后台模式</string>
+    <string name="grant_gone">此文件夹已停止共享</string>
+    <string name="missing_folder">文件夹不可用</string>
+    <string name="invalid_name">名称无效</string>
+    <string name="partial">文件不完整</string>
+    <string name="commit_error">无法保存文件</string>
+    <string name="folder">文件夹</string>
+    <string name="open_phone">在手机上打开 Wasla</string>
+    <string name="file_access">无法访问文件</string>
+    <string name="unavailable_request">无法执行该请求</string>
+    <string name="open_folder">打开文件夹</string>
+</resources>

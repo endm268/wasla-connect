@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Wasla</string>
+    <string name="transfer_channel">Transferts terminés</string>
+    <string name="conn_channel">Connexion en arrière-plan</string>
+    <string name="from_pc_notice">Reçu de l’ordinateur</string>
+    <string name="to_pc_notice">Envoyé à l’ordinateur</string>
+    <string name="bg_title">Wasla fonctionne en arrière-plan</string>
+    <string name="bg_hint">Prêt à se connecter à l’ordinateur associé et à transférer des fichiers</string>
+    <string name="bg_stop">Arrêter le mode arrière-plan</string>
+    <string name="grant_gone">Ce dossier n’est plus partagé</string>
+    <string name="missing_folder">Dossier indisponible</string>
+    <string name="invalid_name">Nom non valide</string>
+    <string name="partial">Fichier incomplet</string>
+    <string name="commit_error">Impossible d’enregistrer le fichier</string>
+    <string name="folder">Dossier</string>
+    <string name="open_phone">Ouvrez Wasla sur le téléphone</string>
+    <string name="file_access">Impossible d’accéder au fichier</string>
+    <string name="unavailable_request">Requête indisponible</string>
+    <string name="open_folder">Ouvrir le dossier</string>
+</resources>

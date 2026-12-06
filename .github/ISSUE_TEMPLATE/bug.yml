@@ -1,0 +1,24 @@
+name: Bug report · بلاغ عن مشكلة
+description: Report a reproducible problem with pairing or transfers.
+title: "[Bug] "
+body:
+  - type: input
+    id: versions
+    attributes:
+      label: Wasla and OS versions on both devices
+      placeholder: "Wasla 0.3.0, Android 14, Windows 11"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce · خطوات تكرار المشكلة
+      description: Include the copy direction when reporting a transfer issue. Use sample file names.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected and actual result · النتيجة المتوقعة والفعلية
+    validations:
+      required: true

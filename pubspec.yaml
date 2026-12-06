@@ -1,0 +1,32 @@
+name: wasla_connect
+description: Local file and folder sharing for Android and Windows.
+publish_to: 'none'
+version: 0.3.0+5
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  flutter_localizations:
+    sdk: flutter
+  basic_utils: ^5.8.2
+  crypto: ^3.0.7
+  file_selector: ^1.1.0
+  ffi: ^2.1.4
+  flutter_secure_storage: ^10.0.0
+  mobile_scanner: ^7.2.0
+  intl: ^0.20.3
+  path: ^1.9.1
+  qr_flutter: ^4.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  generate: true

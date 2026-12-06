@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Wasla</string>
+    <string name="transfer_channel">Completed transfers</string>
+    <string name="conn_channel">Background connection</string>
+    <string name="from_pc_notice">Received from computer</string>
+    <string name="to_pc_notice">Sent to computer</string>
+    <string name="bg_title">Wasla is running in the background</string>
+    <string name="bg_hint">Ready to connect to your paired computer and transfer files</string>
+    <string name="bg_stop">Stop background mode</string>
+    <string name="grant_gone">This folder is no longer shared</string>
+    <string name="missing_folder">Folder unavailable</string>
+    <string name="invalid_name">Invalid name</string>
+    <string name="partial">File incomplete</string>
+    <string name="commit_error">Could not save file</string>
+    <string name="folder">Folder</string>
+    <string name="open_phone">Open Wasla on your phone</string>
+    <string name="file_access">Could not access file</string>
+    <string name="unavailable_request">Request unavailable</string>
+    <string name="open_folder">Open folder</string>
+</resources>

@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Wasla</string>
+    <string name="transfer_channel">Transferencias completadas</string>
+    <string name="conn_channel">Conexión en segundo plano</string>
+    <string name="from_pc_notice">Recibido del ordenador</string>
+    <string name="to_pc_notice">Enviado al ordenador</string>
+    <string name="bg_title">Wasla se ejecuta en segundo plano</string>
+    <string name="bg_hint">Listo para conectar con el ordenador vinculado y transferir archivos</string>
+    <string name="bg_stop">Detener el modo en segundo plano</string>
+    <string name="grant_gone">Esta carpeta ya no está compartida</string>
+    <string name="missing_folder">Carpeta no disponible</string>
+    <string name="invalid_name">Nombre no válido</string>
+    <string name="partial">Archivo incompleto</string>
+    <string name="commit_error">No se pudo guardar el archivo</string>
+    <string name="folder">Carpeta</string>
+    <string name="open_phone">Abre Wasla en el teléfono</string>
+    <string name="file_access">No se pudo acceder al archivo</string>
+    <string name="unavailable_request">Solicitud no disponible</string>
+    <string name="open_folder">Abrir carpeta</string>
+</resources>

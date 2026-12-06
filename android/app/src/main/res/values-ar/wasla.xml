@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">وصلة</string>
+    <string name="transfer_channel">اكتمال نقل الملفات</string>
+    <string name="conn_channel">الاتصال في الخلفية</string>
+    <string name="from_pc_notice">تم الاستلام من الكمبيوتر</string>
+    <string name="to_pc_notice">تم الإرسال إلى الكمبيوتر</string>
+    <string name="bg_title">وصلة يعمل في الخلفية</string>
+    <string name="bg_hint">جاهز للاتصال بالكمبيوتر المقترن ونقل الملفات</string>
+    <string name="bg_stop">إيقاف وضع الخلفية</string>
+    <string name="grant_gone">أُلغيت مشاركة هذا المجلد</string>
+    <string name="missing_folder">المجلد غير متاح</string>
+    <string name="invalid_name">اسم غير صالح</string>
+    <string name="partial">لم يكتمل الملف</string>
+    <string name="commit_error">تعذّر اعتماد الملف</string>
+    <string name="folder">مجلد</string>
+    <string name="open_phone">افتح وصلة على الهاتف</string>
+    <string name="file_access">تعذّر الوصول إلى الملف</string>
+    <string name="unavailable_request">طلب غير متاح</string>
+    <string name="open_folder">فتح المجلد</string>
+</resources>
