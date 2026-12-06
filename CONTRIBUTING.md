@@ -4,7 +4,7 @@ Issues and pull requests are welcome in Arabic or English. For transfer issues, 
 
 ## Run from source
 
-The 0.3.0 preview was built with Flutter 3.50.0 and Dart 3.14.0. Install Flutter and the platform toolchain, then run these commands from the project root.
+The 0.3.0 release was built with Flutter 3.50.0 and Dart 3.14.0. Install Flutter and the platform toolchain, then run these commands from the project root.
 
 ```sh
 flutter doctor -v

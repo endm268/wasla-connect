@@ -5,18 +5,18 @@
 
 ## Download
 
-Open this page on each device and select its download below. Anyone can download the installers without a GitHub account. **0.3.0 is a preview release.**
+Open this page on each device and select its download below. Anyone can download the installers without a GitHub account. The current release is **0.3.0**.
 
 | Device | Installer |
 | --- | --- |
 | Windows PC (x64) | [Download the Windows installer](https://github.com/endm268/wasla-connect/releases/download/v0.3.0/WaslaConnect-Setup-0.3.0-x64.exe) |
 | Android 8+ phone (ARM64) | [Download the Android APK](https://github.com/endm268/wasla-connect/releases/download/v0.3.0/WaslaConnect-0.3.0-arm64.apk) |
 
-**On your PC**, open the downloaded `.exe`, follow the installer, then launch **Wasla Connect** from your desktop or the Start menu. Windows may show an “Unknown publisher” notice because this preview installer is unsigned.
+**On your PC**, open the downloaded `.exe`, follow the installer, then launch **Wasla Connect** from your desktop or the Start menu. Windows may show an “Unknown publisher” notice because the installer is unsigned.
 
 **On your phone**, open the downloaded `.apk`. If Android asks, allow the app that opened the file to install it, then tap **Install** and **Open**. You can turn off that source’s installation permission afterwards.
 
-The Android preview uses a development signing key. SHA-256 checksums are available on the [release page](https://github.com/endm268/wasla-connect/releases/tag/v0.3.0).
+The Android APK uses a development signing key. SHA-256 checksums are available on the [release page](https://github.com/endm268/wasla-connect/releases/tag/v0.3.0).
 
 ![Wasla showing example shared phone folders next to the PC destination pane.](docs/images/files-en.png)
 
